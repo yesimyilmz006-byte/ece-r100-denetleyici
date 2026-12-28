@@ -1,7 +1,9 @@
 ⚡ ECE R100 PRO – Yüksek Voltaj İzolasyon Direnci Denetleyicisi
 
 Yeşim YILMAZ - Şeyma AYDOĞAN
+
 Dr. Öğr. Üyesi Ahmet KARAKÜÇÜK
+
 Bursa Uludağ Üniversitesi Gemlik Asım Kocabıyık Meslek Yüksekokulu - Hibrid ve Elektrikli Taşıtlar Teknolojisi
 
 📌 Proje Hakkında
