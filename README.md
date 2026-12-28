@@ -64,7 +64,7 @@ streamlit run app.py
 
 Uygulamaya internet üzerinden aşağıdaki bağlantıdan ulaşabilirsiniz:
 
-https://ece-r100-denetleyici-qzr4su67xvjtahcxp4cy7.streamlit.app/
+https://ece-r100-denetleyici-qzr4su67xvjtahcpxp4cy7.streamlit.app/
 
 🎯 Projenin Amacı
 
